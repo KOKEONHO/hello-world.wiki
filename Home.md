@@ -6,7 +6,8 @@
 
 > 여기는 인용문입니다.
 
-`public class Main {
+```
+public class Main {
 	public static void main(String[] args) throws IOException {
 
 		BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(System.out));
@@ -32,4 +33,5 @@
 		bw.flush();
 		bw.close();
 	}
-}`
+}
+```
